@@ -1,0 +1,15 @@
+# 核心依赖
+pandas>=1.5.0
+datasets>=2.10.0
+sentence-transformers>=2.2.0
+torch>=2.0.0
+transformers>=4.30.0
+numpy>=1.21.0
+# API调用
+litellm>=1.30.0
+python-dotenv>=1.0.0
+# 微调框架
+swift-llm>=2.0.0
+# 数据处理
+pyarrow>=10.0.0
+faiss-cpu>=1.7.0  # 如果有GPU可以用 faiss-gpu
